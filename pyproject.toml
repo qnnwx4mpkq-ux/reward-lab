@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "reward-lab"
-version = "0.1.0"
+version = "0.2.0"
 description = "Zero-dependency multi-armed bandit simulation with UCB1 and epsilon-greedy policies."
 readme = "README.md"
 requires-python = ">=3.9"

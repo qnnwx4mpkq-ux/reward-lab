@@ -34,3 +34,13 @@ rewardlab run --means 0,1 --steps 500 --fail-on-regret 60
 - Cumulative regret, per-arm pull counts, and final value estimates.
 
 MIT licensed.
+
+## v0.2 — regret confidence intervals
+
+The `ci` subcommand runs several independent seeds and reports a normal-approximation
+95% confidence interval for cumulative regret, avoiding conclusions drawn from a
+single lucky seed:
+
+```bash
+rewardlab ci --means 0,0.5,1 --steps 1000 --runs 30
+```
